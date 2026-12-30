@@ -46,7 +46,7 @@ Synthetic data generation is used to simulate larger workloads, while business i
 ## Pipeline Architecture
 
 ```mermaid
-```mermaid
+
 graph TD
     A["Raw Olist CSV Datasets"] --> B["Data Ingestion and Profiling"]
     B --> C["Synthetic Data Generation"]
@@ -59,7 +59,6 @@ graph TD
     J["Pipeline Automation"] -.-> B
     J -.-> I
     J --> K["Execution Reports"]
-```
 ```
 
 ## Dataset
@@ -145,10 +144,9 @@ graph TD
     DD --> FP
     DS --> FP
     DP["dim_payment_method"] --> FP
-```mermaid
 
 ```
-```
+
 
 Fact table granularity:
 
