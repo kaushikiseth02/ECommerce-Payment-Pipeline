@@ -137,7 +137,6 @@ A local Parquet-based dimensional warehouse containing two fact tables and four 
 ### Dimensional Model
 
 ```mermaid
-```mermaid
 graph TD
     DC["dim_customer"] --> FO["fact_orders"]
     DD["dim_date"] --> FO
@@ -146,6 +145,8 @@ graph TD
     DD --> FP
     DS --> FP
     DP["dim_payment_method"] --> FP
+```mermaid
+
 ```
 ```
 
