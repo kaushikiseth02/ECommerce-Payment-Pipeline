@@ -46,18 +46,20 @@ Synthetic data generation is used to simulate larger workloads, while business i
 ## Pipeline Architecture
 
 ```mermaid
-flowchart TD
-    A[Raw Olist CSV Datasets] --> B[Data Ingestion and Profiling]
-    B --> C[Synthetic Data Generation]
-    C --> D[Data Cleaning and Transformation]
-    D --> E[Data Integration]
-    E --> F[Dimensional Data Warehouse]
-    F --> G[Spark SQL Business Analytics]
-    G --> H[Data Quality and Validation]
-    H --> I[Business Dashboards and Visualization]
-    J[Pipeline Automation] -. Orchestrates .-> B
-    J -. Monitoring and Logging .-> I
-    J --> K[Execution Reports]
+```mermaid
+graph TD
+    A["Raw Olist CSV Datasets"] --> B["Data Ingestion and Profiling"]
+    B --> C["Synthetic Data Generation"]
+    C --> D["Data Cleaning and Transformation"]
+    D --> E["Data Integration"]
+    E --> F["Dimensional Data Warehouse"]
+    F --> G["Spark SQL Business Analytics"]
+    G --> H["Data Quality and Validation"]
+    H --> I["Business Dashboards and Visualization"]
+    J["Pipeline Automation"] -.-> B
+    J -.-> I
+    J --> K["Execution Reports"]
+```
 ```
 
 ## Dataset
@@ -135,14 +137,16 @@ A local Parquet-based dimensional warehouse containing two fact tables and four 
 ### Dimensional Model
 
 ```mermaid
-flowchart TD
-    DC[dim_customer] --> FO[fact_orders]
-    DD[dim_date] --> FO
-    DS[dim_order_status] --> FO
-    DC --> FP[fact_payments]
+```mermaid
+graph TD
+    DC["dim_customer"] --> FO["fact_orders"]
+    DD["dim_date"] --> FO
+    DS["dim_order_status"] --> FO
+    DC --> FP["fact_payments"]
     DD --> FP
     DS --> FP
-    DP[dim_payment_method] --> FP
+    DP["dim_payment_method"] --> FP
+```
 ```
 
 Fact table granularity:
