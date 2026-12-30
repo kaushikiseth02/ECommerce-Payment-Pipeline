@@ -1,0 +1,12 @@
+category,total_checks,passed_checks,failed_checks,pass_rate
+Analytics Financial Reconciliation,6,6,0,100.0
+Analytics Output Validation,16,16,0,100.0
+Business Rule Validation,5,5,0,100.0
+Data Completeness,13,13,0,100.0
+Financial Reconciliation,7,7,0,100.0
+Known Quality Issues,3,3,0,100.0
+Null Validation,6,6,0,100.0
+Primary Key Uniqueness,6,6,0,100.0
+Referential Integrity,8,8,0,100.0
+Schema Validation,13,13,0,100.0
+Synthetic Data Validation,12,12,0,100.0

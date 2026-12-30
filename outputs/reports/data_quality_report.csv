@@ -1,0 +1,96 @@
+category,check_name,expected_value,actual_value,status,validation_timestamp
+Data Completeness,Synthetic customers count,994410,994410,PASS,2026-12-30T12:10:24.082326+00:00
+Data Completeness,Cleaned customers count,994410,994410,PASS,2026-12-30T12:10:24.380659+00:00
+Data Completeness,Synthetic orders count,994410,994410,PASS,2026-12-30T12:10:24.686315+00:00
+Data Completeness,Cleaned orders count,994410,994410,PASS,2026-12-30T12:10:25.019484+00:00
+Data Completeness,Synthetic payments count,1038860,1038860,PASS,2026-12-30T12:10:25.274130+00:00
+Data Completeness,Cleaned payments count,1038860,1038860,PASS,2026-12-30T12:10:25.521993+00:00
+Data Completeness,Integrated dataset row count,994410,994410,PASS,2026-12-30T12:10:25.834348+00:00
+Schema Validation,Integrated dataset column count,44,44,PASS,2026-12-30T12:10:25.846775+00:00
+Data Completeness,dim_customer row count,994410,994410,PASS,2026-12-30T12:10:26.105157+00:00
+Data Completeness,dim_date row count,937,937,PASS,2026-12-30T12:10:26.221329+00:00
+Data Completeness,dim_order_status row count,8,8,PASS,2026-12-30T12:10:26.358290+00:00
+Data Completeness,dim_payment_method row count,5,5,PASS,2026-12-30T12:10:26.488793+00:00
+Data Completeness,fact_orders row count,994410,994410,PASS,2026-12-30T12:10:26.737732+00:00
+Data Completeness,fact_payments row count,1038860,1038860,PASS,2026-12-30T12:10:26.952068+00:00
+Schema Validation,dim_customer column count,7,7,PASS,2026-12-30T12:10:26.975046+00:00
+Schema Validation,dim_date column count,9,9,PASS,2026-12-30T12:10:26.975046+00:00
+Schema Validation,dim_order_status column count,2,2,PASS,2026-12-30T12:10:26.975046+00:00
+Schema Validation,dim_payment_method column count,2,2,PASS,2026-12-30T12:10:26.975046+00:00
+Schema Validation,fact_orders column count,28,28,PASS,2026-12-30T12:10:26.982648+00:00
+Schema Validation,fact_payments column count,17,17,PASS,2026-12-30T12:10:26.982648+00:00
+Schema Validation,dim_customer critical column data types,[],[],PASS,2026-12-30T12:10:27.015351+00:00
+Schema Validation,dim_date critical column data types,[],[],PASS,2026-12-30T12:10:27.015351+00:00
+Schema Validation,dim_order_status critical column data types,[],[],PASS,2026-12-30T12:10:27.015351+00:00
+Schema Validation,dim_payment_method critical column data types,[],[],PASS,2026-12-30T12:10:27.015351+00:00
+Schema Validation,fact_orders critical column data types,[],[],PASS,2026-12-30T12:10:27.015351+00:00
+Schema Validation,fact_payments critical column data types,[],[],PASS,2026-12-30T12:10:27.015351+00:00
+Primary Key Uniqueness,dim_customer duplicate key groups,0,0,PASS,2026-12-30T12:10:31.588408+00:00
+Primary Key Uniqueness,dim_date duplicate key groups,0,0,PASS,2026-12-30T12:10:31.969883+00:00
+Primary Key Uniqueness,dim_order_status duplicate key groups,0,0,PASS,2026-12-30T12:10:32.150921+00:00
+Primary Key Uniqueness,dim_payment_method duplicate key groups,0,0,PASS,2026-12-30T12:10:32.317680+00:00
+Primary Key Uniqueness,fact_orders duplicate key groups,0,0,PASS,2026-12-30T12:10:34.280258+00:00
+Primary Key Uniqueness,fact_payments duplicate key groups,0,0,PASS,2026-12-30T12:10:36.516501+00:00
+Null Validation,dim_customer null primary keys,0,0,PASS,2026-12-30T12:10:36.879059+00:00
+Null Validation,dim_date null primary keys,0,0,PASS,2026-12-30T12:10:37.047250+00:00
+Null Validation,dim_order_status null primary keys,0,0,PASS,2026-12-30T12:10:37.228021+00:00
+Null Validation,dim_payment_method null primary keys,0,0,PASS,2026-12-30T12:10:37.369540+00:00
+Null Validation,fact_orders null primary keys,0,0,PASS,2026-12-30T12:10:37.649182+00:00
+Null Validation,fact_payments null primary keys,0,0,PASS,2026-12-30T12:10:37.888605+00:00
+Referential Integrity,fact_orders.customer_id -> dim_customer.customer_id,0,0,PASS,2026-12-30T12:10:42.005220+00:00
+Referential Integrity,fact_orders.date_key -> dim_date.date_key,0,0,PASS,2026-12-30T12:10:42.652059+00:00
+Referential Integrity,fact_orders.status_key -> dim_order_status.status_key,0,0,PASS,2026-12-30T12:10:43.079029+00:00
+Referential Integrity,fact_payments.customer_id -> dim_customer.customer_id,0,0,PASS,2026-12-30T12:10:47.875009+00:00
+Referential Integrity,fact_payments.date_key -> dim_date.date_key,0,0,PASS,2026-12-30T12:10:48.065835+00:00
+Referential Integrity,fact_payments.status_key -> dim_order_status.status_key,0,0,PASS,2026-12-30T12:10:48.268920+00:00
+Referential Integrity,fact_payments.payment_method_key -> dim_payment_method.payment_method_key,0,0,PASS,2026-12-30T12:10:48.466176+00:00
+Referential Integrity,fact_payments.order_id -> fact_orders.order_id,0,0,PASS,2026-12-30T12:10:51.240684+00:00
+Business Rule Validation,Negative payment values,0,0,PASS,2026-12-30T12:10:51.621276+00:00
+Business Rule Validation,Negative installment values,0,0,PASS,2026-12-30T12:10:51.818208+00:00
+Business Rule Validation,Invalid payment sequence,0,0,PASS,2026-12-30T12:10:52.073169+00:00
+Business Rule Validation,Null payment values,0,0,PASS,2026-12-30T12:10:52.328279+00:00
+Business Rule Validation,Null installment values,0,0,PASS,2026-12-30T12:10:52.516193+00:00
+Known Quality Issues,Flagged order quality issues,14050,14050,PASS,2026-12-30T12:10:52.906825+00:00
+Known Quality Issues,Flagged payment quality issues,110,110,PASS,2026-12-30T12:10:53.125537+00:00
+Known Quality Issues,Orders with missing payments,10,10,PASS,2026-12-30T12:10:53.312324+00:00
+Synthetic Data Validation,customers original records,99441,99441,PASS,2026-12-30T12:10:53.555659+00:00
+Synthetic Data Validation,customers synthetic records,894969,894969,PASS,2026-12-30T12:10:53.746674+00:00
+Synthetic Data Validation,orders original records,99441,99441,PASS,2026-12-30T12:10:53.966899+00:00
+Synthetic Data Validation,orders synthetic records,894969,894969,PASS,2026-12-30T12:10:54.119983+00:00
+Synthetic Data Validation,payments original records,103886,103886,PASS,2026-12-30T12:10:54.305179+00:00
+Synthetic Data Validation,payments synthetic records,934974,934974,PASS,2026-12-30T12:10:54.505404+00:00
+Synthetic Data Validation,customers batch IDs,"[0, 1, 2, 3, 4, 5, 6, 7, 8, 9]","[0, 1, 2, 3, 4, 5, 6, 7, 8, 9]",PASS,2026-12-30T12:10:55.132755+00:00
+Synthetic Data Validation,customers invalid lineage,0,0,PASS,2026-12-30T12:10:55.620105+00:00
+Synthetic Data Validation,orders batch IDs,"[0, 1, 2, 3, 4, 5, 6, 7, 8, 9]","[0, 1, 2, 3, 4, 5, 6, 7, 8, 9]",PASS,2026-12-30T12:10:55.898423+00:00
+Synthetic Data Validation,orders invalid lineage,0,0,PASS,2026-12-30T12:10:56.051400+00:00
+Synthetic Data Validation,payments batch IDs,"[0, 1, 2, 3, 4, 5, 6, 7, 8, 9]","[0, 1, 2, 3, 4, 5, 6, 7, 8, 9]",PASS,2026-12-30T12:10:56.358028+00:00
+Synthetic Data Validation,payments invalid lineage,0,0,PASS,2026-12-30T12:10:56.517905+00:00
+Financial Reconciliation,Synthetic payments total payment amount,160053437.77,160053437.77,PASS,2026-12-30T12:10:57.560393+00:00
+Financial Reconciliation,Cleaned payments total payment amount,160053437.77,160053437.77,PASS,2026-12-30T12:10:58.085473+00:00
+Financial Reconciliation,Integrated orders total payment amount,160053437.77,160053437.77,PASS,2026-12-30T12:10:58.675868+00:00
+Financial Reconciliation,Warehouse fact_orders total payment amount,160053437.77,160053437.77,PASS,2026-12-30T12:10:59.006980+00:00
+Financial Reconciliation,Warehouse fact_payments total payment amount,160053437.77,160053437.77,PASS,2026-12-30T12:10:59.293185+00:00
+Financial Reconciliation,Original fact_orders payment amount,16008872.12,16008872.12,PASS,2026-12-30T12:10:59.677347+00:00
+Financial Reconciliation,Original fact_payments payment amount,16008872.12,16008872.12,PASS,2026-12-30T12:10:59.981264+00:00
+Analytics Output Validation,business_kpis available and non-empty,True,True,PASS,2026-12-30T12:11:00.030408+00:00
+Analytics Output Validation,customer_analysis available and non-empty,True,True,PASS,2026-12-30T12:11:00.036688+00:00
+Analytics Output Validation,repeat_customer_analysis available and non-empty,True,True,PASS,2026-12-30T12:11:00.040724+00:00
+Analytics Output Validation,monthly_trends available and non-empty,True,True,PASS,2026-12-30T12:11:00.042740+00:00
+Analytics Output Validation,state_analysis available and non-empty,True,True,PASS,2026-12-30T12:11:00.047931+00:00
+Analytics Output Validation,city_analysis available and non-empty,True,True,PASS,2026-12-30T12:11:00.052735+00:00
+Analytics Output Validation,order_status_analysis available and non-empty,True,True,PASS,2026-12-30T12:11:00.052735+00:00
+Analytics Output Validation,fulfillment_kpis available and non-empty,True,True,PASS,2026-12-30T12:11:00.052735+00:00
+Analytics Output Validation,delivery_analysis available and non-empty,True,True,PASS,2026-12-30T12:11:00.052735+00:00
+Analytics Output Validation,delivery_kpis available and non-empty,True,True,PASS,2026-12-30T12:11:00.066568+00:00
+Analytics Output Validation,payment_method_analysis available and non-empty,True,True,PASS,2026-12-30T12:11:00.066568+00:00
+Analytics Output Validation,installment_analysis available and non-empty,True,True,PASS,2026-12-30T12:11:00.066568+00:00
+Analytics Output Validation,monthly_growth available and non-empty,True,True,PASS,2026-12-30T12:11:00.066568+00:00
+Analytics Output Validation,state_ranking available and non-empty,True,True,PASS,2026-12-30T12:11:00.084679+00:00
+Analytics Output Validation,cumulative_payments available and non-empty,True,True,PASS,2026-12-30T12:11:00.092726+00:00
+Analytics Output Validation,customer_segmentation available and non-empty,True,True,PASS,2026-12-30T12:11:00.092726+00:00
+Analytics Financial Reconciliation,monthly_trends payment reconciliation,16008872.12,16008872.12,PASS,2026-12-30T12:11:00.114172+00:00
+Analytics Financial Reconciliation,state_analysis payment reconciliation,16008872.12,16008872.12,PASS,2026-12-30T12:11:00.120404+00:00
+Analytics Financial Reconciliation,order_status_analysis payment reconciliation,16008872.12,16008872.12,PASS,2026-12-30T12:11:00.124304+00:00
+Analytics Financial Reconciliation,payment_method_analysis payment reconciliation,16008872.12,16008872.12,PASS,2026-12-30T12:11:00.129831+00:00
+Analytics Financial Reconciliation,installment_analysis payment reconciliation,16008872.12,16008872.12,PASS,2026-12-30T12:11:00.132248+00:00
+Analytics Financial Reconciliation,customer_segmentation payment reconciliation,16008872.12,16008872.12,PASS,2026-12-30T12:11:00.132248+00:00

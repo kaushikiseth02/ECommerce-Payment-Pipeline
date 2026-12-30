@@ -1,0 +1,15 @@
+visualization,file_size_kb,status
+01_business_kpi_dashboard.png,156.11,PASS
+02_monthly_order_trends.png,199.2,PASS
+03_monthly_payment_trends.png,222.08,PASS
+04_monthly_payment_growth.png,174.2,PASS
+05_cumulative_payments.png,197.16,PASS
+06_top_states.png,100.52,PASS
+07_top_cities.png,146.86,PASS
+08_payment_methods.png,127.71,PASS
+09_installment_analysis.png,115.17,PASS
+10_order_status.png,116.68,PASS
+11_delivery_performance.png,131.58,PASS
+12_customer_segmentation.png,98.76,PASS
+13_repeat_customers.png,109.38,PASS
+14_data_quality_dashboard.png,270.52,PASS
